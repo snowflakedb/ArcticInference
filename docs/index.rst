@@ -48,6 +48,9 @@ Model Optimization
 Other Optimizations
 ~~~~~~~~~~~~~~~~~~~
 
+🚀 :ref:`dynasor`: Dynamically stop reasoning when the model has enough
+   information to reach an answer.
+
 🚀 :ref:`embeddings` [`blog <https://www.snowflake.com/en/engineering-blog/embedding-inference-arctic-16x-faster/>`__]:
    Accelerate embedding performance with parallel tokenization, byte outputs,
    and GPU load-balanced replicas.
@@ -167,3 +170,10 @@ Offline
    :hidden:
 
    embeddings
+
+.. toctree::
+   :maxdepth: 1
+   :caption: Other Optimizations
+   :hidden:
+
+   dynasor
